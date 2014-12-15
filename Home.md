@@ -1,4 +1,4 @@
 Welcome to the NORD POS Wiki!
 
-## Installation Guids
+## Installation Guides
 * [Upgrade Openbravo POS 2.30.2](https://github.com/nordpos/nordpos/wiki/Upgrade-Openbravo-POS-2.30.2-to-NORD-POS)
