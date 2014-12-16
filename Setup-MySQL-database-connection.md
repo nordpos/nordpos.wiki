@@ -42,7 +42,7 @@ $ ./configure.sh
 ```
 $ ./start.sh
 ```
-7) Allow create new database
+7) Allow create new database.
 
 ![Default Database Create](https://cloud.githubusercontent.com/assets/1005780/5457653/696e7c60-8576-11e4-8abe-051d47ec20b4.png)
 
