@@ -22,7 +22,7 @@ $ ./configure.sh
 ```
 6) Set database link `jdbc:derby://localhost:1527/openbravopos-database`, user name `APP` and password `app`. 
 
-![Database Config](https://cloud.githubusercontent.com/assets/1005780/5430923/4ca50b8e-8446-11e4-9a88-5545ab19da4a.png)
+![Database Config](https://cloud.githubusercontent.com/assets/1005780/5457538/909554ea-8575-11e4-825e-fbf7167e5191.png)
 
 7) Save configuration change and start NORD POS.
 ```
@@ -30,7 +30,7 @@ $ ./start.sh
 ```
 8) Allow database upgrade.
 
-![Da](https://cloud.githubusercontent.com/assets/1005780/5430922/4ca2feac-8446-11e4-8e64-b7ccd2c58844.png)
+![Database upgrade](https://cloud.githubusercontent.com/assets/1005780/5430922/4ca2feac-8446-11e4-8e64-b7ccd2c58844.png)
 
 9) After complete upgrade script, you will be get a new NORD POS with your Openbravo POS database.
 
