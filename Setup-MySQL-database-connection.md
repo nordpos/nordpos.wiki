@@ -37,3 +37,24 @@ $ ./configure.sh
 5) Disable start-up of Apache Derby Network Server.
 
 ![Database Server Start-up disable](https://cloud.githubusercontent.com/assets/1005780/5457537/90572f44-8575-11e4-8134-fdd0cdb5d9f0.png)
+
+6) Save configuration changes and start NORD POS.
+```
+$ ./start.sh
+```
+7) Allow create new database
+
+![Default Database Create](https://cloud.githubusercontent.com/assets/1005780/5457653/696e7c60-8576-11e4-8abe-051d47ec20b4.png)
+
+**or**
+
+7) Allow database upgrade.
+
+![Database upgrade](https://cloud.githubusercontent.com/assets/1005780/5430922/4ca2feac-8446-11e4-8e64-b7ccd2c58844.png)
+
+8) After run initiation scripts, the application deploy(or upgrade) NORD POS database into your MySQL Server and run login panel.
+
+**Finish**
+
+![Login panel](https://cloud.githubusercontent.com/assets/1005780/5457774/521a996c-8577-11e4-994d-2481e7d353da.png)
+
