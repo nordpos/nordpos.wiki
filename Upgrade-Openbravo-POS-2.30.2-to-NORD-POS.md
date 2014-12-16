@@ -1,4 +1,4 @@
-## For Linux
+## Upgrade Apache Derby DB For Linux
 1) First step, you need download binary package.
 ```
 $ wget http://sourceforge.net/projects/nordpos/files/app-platform/nordpos-3.0.0CE-linux-binary.tar.gz
