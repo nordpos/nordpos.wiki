@@ -27,7 +27,7 @@ $ ./configure.sh
 $ ./start.sh
 ```
 
-** Finish **
+**Finish**
 
 ![Maintenance menu ru](https://cloud.githubusercontent.com/assets/1005780/5483486/d5e93d54-869c-11e4-830a-f501b65f35e5.png)
 
