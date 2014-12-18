@@ -12,8 +12,22 @@ $ unzip nordpos-translation-ru-master.zip
 ```
 $ cp -rT ./nordpos-translation-ru-master ./
 ```
-4) Remove 
+4) Remove source codes of localization.
 ```
 $ rm -rf nordpos-translation-ru-master
 ```
-5) Start configuration and select 
+5) Start configuration and select Russian locale.
+```
+$ ./configure.sh
+```
+![Russian Locale](https://cloud.githubusercontent.com/assets/1005780/5483485/d5e89bce-869c-11e4-8270-dae2d4b71db4.png)
+
+6) Save configuration changes and start NORD POS.
+```
+$ ./start.sh
+```
+
+** Finish **
+
+![Maintenance menu ru](https://cloud.githubusercontent.com/assets/1005780/5483486/d5e93d54-869c-11e4-830a-f501b65f35e5.png)
+
