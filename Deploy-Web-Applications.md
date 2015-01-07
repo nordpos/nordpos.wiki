@@ -15,3 +15,33 @@ $ ./configure.sh
 
 ![Web applications Info](https://cloud.githubusercontent.com/assets/1005780/5626631/21d6cd38-95b8-11e4-9832-d119311b1175.png)
 
+## Deploy Java servlets
+
+1) open webapps sub-folder in application folder;
+2) create new folder product-catalog in webapps;
+3) download war package of Java servlet;
+http://sourceforge.net/projects/nordpos/files/product-catalog/nordpos-product-catalog-1.2.0.war
+4) extract content of war package to product-catalog folder for deploy;
+5) open ./product-catalog/WEB-INF/lib in webapps and remove file derbyclient-10.11.1.1.jar This is duplicate library of Derby Client.
+6) restart NORD POS application;
+7) open http://localhost:8135/product-catalog for check deployed web application.
+
+If you need change database connection parameters:
+8) open in text editor ./product-catalog/WEB-INF/web.xml and set <context-param> tags;
+
+If you want add link into ROOT web page:
+9) open ./ROOT/WEB-INF/jsp/present.jsp and add link into content layout:
+```
+    <stripes:layout-component name="content">
+        <div class="ui-body">           
+            <a href="http://www.nordpos.mobi">
+                <img src="<c:url value='/image/logo.png' />" alt="NORD POS mobi"/>
+            </a>           
+            <p><fmt:message key="label.present" /></p>
+            <a href="./product-catalog"
+                           class="ui-btn ui-shadow ui-corner-all"
+                           role="button">Product Catalog</a>
+        </div>
+    </stripes:layout-component>
+```
+10) Restart NORD POS and refresh pages.
