@@ -17,28 +17,27 @@ $ ./configure.sh
 
 ## Deploy Java servlets
 
-1) open webapps sub-folder in application folder;
+1) Open `webapps` sub-folder in application folder.
 
-2) create new folder product-catalog in webapps;
+2) Create new folder `product-catalog` or `restaurant-service` in `webapps`.
 
-3) download war package of Java servlet;
-http://sourceforge.net/projects/nordpos/files/product-catalog/nordpos-product-catalog-1.2.0.war
+3) download war package of Java servlet: Product catalog or Restaurant service.
 
-4) extract content of war package to product-catalog folder for deploy;
+4) Extract content of war package to `product-catalog` or `restaurant-service` for deploy;
 
-5) open ./product-catalog/WEB-INF/lib in webapps and remove file derbyclient-10.11.1.1.jar This is duplicate library of Derby Client.
+5) Open `./WEB-INF/lib` in web application folders and remove file `derbyclient-10.11.1.1.jar`. This is duplicate library of Derby Client.
 
-6) restart NORD POS application;
+6) Start NORD POS application.
 
-7) open http://localhost:8135/product-catalog for check deployed web application.
+7) Open http://localhost:8135/product-catalog or http://localhost:8135/restaurant-service for check deployed web applications.
 
 If you need change database connection parameters:
 
-8) open in text editor ./product-catalog/WEB-INF/web.xml and set <context-param> tags;
+8) Open in text editor `./WEB-INF/web.xml` and set `<context-param>` tags.
 
 If you want add link into ROOT web page:
 
-9) open ./ROOT/WEB-INF/jsp/present.jsp and add link into content layout:
+9) open `./ROOT/WEB-INF/jsp/present.jsp` and add link into content layout:
 ```
     <stripes:layout-component name="content">
         <div class="ui-body">           
@@ -49,6 +48,9 @@ If you want add link into ROOT web page:
             <a href="./product-catalog"
                            class="ui-btn ui-shadow ui-corner-all"
                            role="button">Product Catalog</a>
+            <a href="./restaurant-service"
+                           class="ui-btn ui-shadow ui-corner-all"
+                           role="button">Restaurant Service</a>
         </div>
     </stripes:layout-component>
 ```
