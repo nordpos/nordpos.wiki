@@ -21,7 +21,7 @@ $ ./configure.sh
 
 2) Create new folder `product-catalog` or `restaurant-service` in `webapps`.
 
-3) download war package of Java servlet: Product catalog or Restaurant service.
+3) download war package of Java servlet: [Product catalog](https://sourceforge.net/projects/nordpos/files/product-catalog/) or [Restaurant service](https://sourceforge.net/projects/nordpos/files/restaurant-service/).
 
 4) Extract content of war package to `product-catalog` or `restaurant-service` for deploy;
 
@@ -29,7 +29,7 @@ $ ./configure.sh
 
 6) Start NORD POS application.
 
-7) Open http://localhost:8135/product-catalog or http://localhost:8135/restaurant-service for check deployed web applications.
+7) Open (http://localhost:8135/product-catalog) or (http://localhost:8135/restaurant-service) for check deployed web applications.
 
 If you need change database connection parameters:
 
@@ -37,8 +37,8 @@ If you need change database connection parameters:
 
 If you want add link into ROOT web page:
 
-9) open `./ROOT/WEB-INF/jsp/present.jsp` and add link into content layout:
-```
+9) Open `./ROOT/WEB-INF/jsp/present.jsp` and add link into content layout:
+```XML
     <stripes:layout-component name="content">
         <div class="ui-body">           
             <a href="http://www.nordpos.mobi">
@@ -56,3 +56,7 @@ If you want add link into ROOT web page:
 ```
 
 10) Restart NORD POS and refresh pages.
+
+**READY**
+
+![Web Apps Deploy](https://cloud.githubusercontent.com/assets/1005780/5649533/dae10880-96c0-11e4-9866-b5a1c161c05d.png)
