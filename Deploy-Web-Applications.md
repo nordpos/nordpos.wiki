@@ -29,7 +29,7 @@ $ ./configure.sh
 
 6) Start NORD POS application.
 
-7) Open (http://localhost:8135/product-catalog) or (http://localhost:8135/restaurant-service) for check deployed web applications.
+7) Open `http://localhost:8135/product-catalog` or `http://localhost:8135/restaurant-service` for check deployed web applications.
 
 If you need change database connection parameters:
 
