@@ -28,7 +28,7 @@ Download a last release of the web-application servlet. Now available three type
 * [product-catalog](https://sourceforge.net/projects/nordpos/files/product-catalog/); 
 * [restaurant-service](https://sourceforge.net/projects/nordpos/files/restaurant-service/).
 
-Before continue, you can unzip `web-application.war` and change context parameters of your servlet. After you need open the Tomcat web management interface in a web browser: 
+For example can unzip `web-application.war` and change context parameters of your servlet. After you need open the Tomcat web management interface in a web browser: 
 ```bash
 http://your_ip_address:8080/manager
 ```
@@ -70,16 +70,17 @@ Also you need set application `ID` in the `/WEB-INF/web.xml`. Example, the `ID` 
     </context-param>
 ```
 ## Upgrade application database
-Before start servlet you need upgrade [Openbravo POS](http://sourceforge.net/projects/openbravopos/), [uniCenta oPOS](http://sourceforge.net/projects/unicentaopos/) and [Wanda POS](http://sourceforge.net/projects/wandaposdapos/) database.
-### Create CODE field
-You need insert new field to `CATEGORIES` of [Openbravo POS](http://sourceforge.net/projects/openbravopos/), [uniCenta oPOS](http://sourceforge.net/projects/unicentaopos/) and [Wanda POS](http://sourceforge.net/projects/wandaposdapos/) applications. Add `CODE` column to `CATEGORIES` table for generate barcode of the product.
-```sql
-   ALTER TABLE CATEGORIES ADD COLUMN CODE VARCHAR(255);
-```
-### Create VALIDFROM field
-Upgrade TAXES table for supported a new tax logic algorithm for [uniCenta oPOS](http://sourceforge.net/projects/unicentaopos/) and [Wanda POS](http://sourceforge.net/projects/wandaposdapos/) applications. Add `VALIDFROM` column to `TAXES` table.
+Before start servlet you need upgrade [Openbravo POS](http://sourceforge.net/projects/openbravopos/), [uniCenta oPOS](http://sourceforge.net/projects/unicentaopos/) and [Wanda POS](http://sourceforge.net/projects/wandaposdapos/) database. NORD POS DAO support these applications, but you need upgrade the exists database(example for MySQL):
 ```sql
 ALTER TABLE TAXES ADD COLUMN VALIDFROM DATETIME DEFAULT '2001-01-01 00:00:00' NOT NULL;
+
+ALTER TABLE TICKETLINES ADD COLUMN ID VARCHAR(255);
+ALTER TABLE CATEGORIES ADD COLUMN CODE VARCHAR(255);
+ALTER TABLE LOCATIONS ADD COLUMN ISCLOSE BIT DEFAULT b'0' NOT NULL;
+ALTER TABLE CUSTOMERS ADD COLUMN PROPERTIES MEDIUMBLOB;
+ALTER TABLE STOCKCURRENT ADD COLUMN ID VARCHAR(255);
+ALTER TABLE PEOPLE ADD COLUMN PROPERTIES MEDIUMBLOB;
 ```
+After upgrade you can use jointly desktop and web application.
 ***
-**These changes do not affect to the compatibility the desktop POS and web-servlet, after upgrade you can use both the Openbravo POS and mobile POS back-end.**
+**These changes do not affect to the compatibility the desktop POS and web-servlet, after upgrade you can use both your applications and mobile POS back-end.**
