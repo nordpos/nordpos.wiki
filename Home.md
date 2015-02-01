@@ -7,3 +7,7 @@ NORD POS is an open source version of the business management software, and it i
 * [Setup MySQL database connection](https://github.com/nordpos/nordpos/wiki/Setup-MySQL-database-connection)
 * [Localization to Russian](https://github.com/nordpos/nordpos/wiki/Localization-to-Russian) 
 
+## Deploy Web Applications to Web Servers
+* [Embedded Jetty](https://github.com/nordpos/nordpos/wiki/Deploy-Web-Applications-to-Embedded-Jetty-Server)
+* [Remote Tomcat](https://github.com/nordpos/nordpos/wiki/Deploy-Web-Applications-to-Remote-Tomcat-Server)
+
