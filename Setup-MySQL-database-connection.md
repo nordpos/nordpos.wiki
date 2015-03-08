@@ -11,7 +11,7 @@ CREATE DATABASE nordpos_db;
 
 1) Create database back-up.
 ```
-$ mysqldump -h localhost -u root -p nordpos_db > nordpos_db.sql
+$ mysqldump -h localhost -u user_name -p nordpos_db > nordpos_db.sql
 ```
 2) Create user and grant the access for NORD POS database.
 ```
