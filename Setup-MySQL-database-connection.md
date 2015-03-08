@@ -2,7 +2,7 @@
 
 1) Create new database.
 ```
-$ mysql -uroot -p
+$ mysql -u user_name -p
 ```
 ```sql
 CREATE DATABASE nordpos_db;
